@@ -1,6 +1,6 @@
 {
- "version": "5.3.3",
- "url": "https://github.com/Creativedaniel/vhostdeck/releases/download/v5.3.3/vhostdeck-5.3.3.zip",
- "sha256": "3b22d42d589a7cf0269c640c9e1bafcef82e1a7fcbba8d3cdd82b9d7fdcb9d29",
- "notes": "- Temporary addresses no longer look like a copy of the domain (Chrome showed a warning)\n- Mail server installs on servers without IPv6"
+ "version": "5.3.4",
+ "url": "https://github.com/Creativedaniel/vhostdeck/releases/download/v5.3.4/vhostdeck-5.3.4.zip",
+ "sha256": "f6904976b7bb346bbc583209bd71d12c213f264e019cf6e4829b53dbbb388688",
+ "notes": "- On phones the menu starts closed instead of covering the page"
 }
