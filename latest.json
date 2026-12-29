@@ -1,0 +1,6 @@
+{
+ "version": "5.3.2",
+ "url": "https://github.com/Creativedaniel/vhostdeck/releases/download/v5.3.2/vhostdeck-5.3.2.zip",
+ "sha256": "8682d399de7e478cd2ba6d92648f986a288d14409c3eed83bdc1a35bef3a5ec3",
+ "notes": "First public release (beta).\n\n- Free edition: up to 5 sites, no time limit, no key\n- One-command installer that checks the signature of the package\n- Import from Plesk: databases used by subdomains, Laravel sites served through `.htaccess`, PrestaShop rules\n- Installs on servers without IPv6\n- Notification emails with a clear layout, readable in light and dark mode"
+}
