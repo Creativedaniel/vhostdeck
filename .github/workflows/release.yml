@@ -1,0 +1,26 @@
+name: Release
+on:
+  push:
+    branches: [packages]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: packages }
+      - name: Rebuild, check and publish the package
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          set -euo pipefail
+          [ -f latest.json ] || exit 0
+          V=$(jq -r .version latest.json); F=vhostdeck-$V.zip
+          ls "$F".part-* >/dev/null 2>&1 || { echo "Package not complete yet"; exit 0; }
+          mkdir out; cat "$F".part-* > "out/$F"
+          if [ "$(sha256sum "out/$F" | cut -d' ' -f1)" != "$(jq -r .sha256 latest.json)" ]; then echo "Package not complete yet"; exit 0; fi
+          unzip -q "out/$F" -d tmp
+          mv "tmp/vhostdeck-$V.tar.gz" out/vhostdeck.tar.gz; mv "tmp/vhostdeck-$V.tar.gz.sig" out/vhostdeck.tar.gz.sig
+          cp latest.json get.sh out/
+          jq -r .notes latest.json > notes.md
+          gh release view "v$V" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "v$V" out/* -R "$GITHUB_REPOSITORY" --target main --title "Vhostdeck $V (beta)" --notes-file notes.md --latest
