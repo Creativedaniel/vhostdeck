@@ -1,6 +1,6 @@
 {
- "version": "5.3.4",
- "url": "https://github.com/Creativedaniel/vhostdeck/releases/download/v5.3.4/vhostdeck-5.3.4.zip",
- "sha256": "f6904976b7bb346bbc583209bd71d12c213f264e019cf6e4829b53dbbb388688",
- "notes": "- On phones the menu starts closed instead of covering the page"
+ "version": "5.3.5",
+ "url": "https://github.com/Creativedaniel/vhostdeck/releases/download/v5.3.5/vhostdeck-5.3.5.zip",
+ "sha256": "239de373d4fc27e0fcfd76e60a3ea4bee1604e1934e019ffe9018a0e63143fa0",
+ "notes": "- Subdomains are listed under their main domain, with status, size and direct links, in every list of the panel"
 }
