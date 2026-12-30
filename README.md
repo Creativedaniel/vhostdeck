@@ -75,7 +75,7 @@ Free has no time limit and needs no key. Pro is not on sale yet: write to info@c
 | **WordPress** | All installs in one list, one-click admin login, updates (single, all, automatic with backup first), hardening, maintenance, debug, integrity check |
 | **Web protection** | ModSecurity + OWASP CRS (off / detect / block) with blocked-request log and rule exclusions, hotlink protection, custom error pages |
 | **PHP** | 7.4–8.5 per site, limits, extra nginx/PHP directives (safe subset), **extensions per version**, max PHP processes per site |
-| **SSL** | Let's Encrypt in one click, auto-renew, wildcard (with DNS here), custom certificates, HSTS |
+| **SSL** | HTTPS with Let's Encrypt in one click (one site or all), by itself on new sites as soon as the domain points here, auto-renew, wildcard (with DNS here), custom certificates, HSTS |
 | **Node.js** | Official 18–24 per site, `npm install`, always-on app published on the domain over HTTPS |
 | **Docker** | Install, run containers from an image (ports bound to 127.0.0.1, volumes, env), logs, publish on a domain |
 | **Files** | File manager (upload up to 512 MB, edit, zip/unzip, permissions), SFTP with password or key, **extra SFTP accounts** |

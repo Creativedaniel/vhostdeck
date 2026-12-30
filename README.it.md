@@ -96,7 +96,7 @@ La Free non scade e non vuole nessuna chiave. La Pro non è ancora in vendita: s
 | **Installa app** | WordPress, PrestaShop, Joomla, Drupal e Laravel in un clic: ultima versione ufficiale, database creato da solo, PHP adeguato |
 | **Protezione** | Firewall applicativo ModSecurity con regole OWASP (spento, solo segnalazione, blocco) con elenco delle richieste fermate ed esclusione delle regole, protezione hotlink, pagine di errore personalizzate |
 | **Hosting e PHP** | PHP 7.4–8.5 per sito, limiti PHP, preset PrestaShop, direttive nginx e PHP aggiuntive (solo quelle sicure), blocco funzioni di sistema |
-| **SSL** | Let's Encrypt in un clic, rinnovo automatico, wildcard `*.dominio` (con il DNS qui), certificati caricati, HSTS |
+| **SSL** | HTTPS con Let's Encrypt in un clic (un sito o tutti), da solo sui siti nuovi appena il dominio punta qui, rinnovo automatico, wildcard `*.dominio` (con il DNS qui), certificati caricati, HSTS |
 | **Indirizzi** | www / senza www, alias che rimandano al principale, cartelle protette da password, statistiche visite (GoAccess) |
 | **App** | Node.js, Python e Laravel Reverb pubblicati su HTTPS con websocket (porta locale) |
 | **WordPress** | Elenco di tutti i WordPress con aggiornamenti da fare, accesso admin con un clic, aggiornamenti singoli, di tutti o automatici con backup prima, sicurezza (xmlrpc, PHP in uploads, file sensibili, nomi utente, modifica file, permessi, chiavi), manutenzione, debug, controllo integrità |
