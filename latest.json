@@ -1,6 +1,6 @@
 {
- "version": "5.3.6",
- "url": "https://github.com/Creativedaniel/vhostdeck/releases/download/v5.3.6/vhostdeck-5.3.6.zip",
- "sha256": "2f694b29176123f935d75da4a975d27666f5512cefc25a4047bdc569ee878790",
- "notes": "- CPU in the home page and in the phone app is now an average, not the peak caused by opening the page\n- The services list uses far less CPU\n- Long panel names no longer cover the menu arrow; first steps are readable in dark mode"
+ "version": "5.3.7",
+ "url": "https://github.com/Creativedaniel/vhostdeck/releases/download/v5.3.7/vhostdeck-5.3.7.zip",
+ "sha256": "440570fc75a43664f9277e904171ff27e647c88eac7bb1c4e4c022cc12fdf5eb",
+ "notes": "- HTTPS in one click: one button per site, or one for all of them\n- New sites get their Let's Encrypt certificate by themselves, as soon as the domain points to the server\n- An alias that points elsewhere no longer blocks the certificate; it is added later on its own\n- Uploaded certificates switch to Let's Encrypt before they expire\n- Temporary certificates are no longer shown as valid"
 }
