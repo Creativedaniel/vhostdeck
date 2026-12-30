@@ -1,6 +1,6 @@
 {
- "version": "5.3.5",
- "url": "https://github.com/Creativedaniel/vhostdeck/releases/download/v5.3.5/vhostdeck-5.3.5.zip",
- "sha256": "239de373d4fc27e0fcfd76e60a3ea4bee1604e1934e019ffe9018a0e63143fa0",
- "notes": "- Subdomains are listed under their main domain, with status, size and direct links, in every list of the panel"
+ "version": "5.3.6",
+ "url": "https://github.com/Creativedaniel/vhostdeck/releases/download/v5.3.6/vhostdeck-5.3.6.zip",
+ "sha256": "2f694b29176123f935d75da4a975d27666f5512cefc25a4047bdc569ee878790",
+ "notes": "- CPU in the home page and in the phone app is now an average, not the peak caused by opening the page\n- The services list uses far less CPU\n- Long panel names no longer cover the menu arrow; first steps are readable in dark mode"
 }
